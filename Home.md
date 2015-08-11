@@ -19,7 +19,7 @@ What does the QoS-field signalise? It's neither of:
 2. The frame is part of transmission that is belwill be delivered at most/at least/ exactly once
 
 My guess is that ACK, REC and COMP are logically more like QoS 0 messages since they are not meant to be acknowledged.
-A QoS 2 Publish really is a Qos 1 message that request a bit more logic on the side.
+A QoS 2 Publish really is a Qos 1 message that requests a bit more logic on the side.
 
 I have seen the mosquitto client-library (while talking to a mosquitto server) die with an error upon reception of PUBRECs with unknown IDs...
 So out in 'the field', PUBRECs are not welcome if there has not been a previous PUBLISH.
